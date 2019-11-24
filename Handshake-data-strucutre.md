@@ -1,0 +1,2 @@
+The handshake is used when initializing a `YoVariableClient` and contains the following information:
+- Structure of the `YoVariableRegistry`s and `YoVariable`s that will be published during this session.
